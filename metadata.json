@@ -1,0 +1,6 @@
+{
+  "name": "AI Codebreaker — The Hill Climbing Challenge",
+  "description": "An interactive educational AI optimization puzzle game where a local Hill Climbing algorithm discovers a 4-digit code using steepest-descent search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
